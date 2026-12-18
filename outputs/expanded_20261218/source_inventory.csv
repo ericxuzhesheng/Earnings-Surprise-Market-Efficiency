@@ -333,6 +333,7 @@ data_raw/expansion_20261218/report_rc/20261201_20261204.parquet,report_rc,637,Fa
 data_raw/expansion_20261218/report_rc/20261205_20261211.parquet,report_rc,1170,False
 data_raw/expansion_20261218/report_rc/20261211_20261211.parquet,report_rc,70,False
 data_raw/expansion_20261218/report_rc/20261212_20261218.parquet,report_rc,1041,False
+data_raw/expansion_20261218/report_rc/20261218_20261218.parquet,report_rc,21,False
 data_raw/expansion_20261218/stock_basic/D.csv,stock_basic,347,False
 data_raw/expansion_20261218/stock_basic/L.csv,stock_basic,5583,False
 data_raw/expansion_20261218/stock_basic/P.csv,stock_basic,0,False
